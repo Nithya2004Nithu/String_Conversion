@@ -1,0 +1,49 @@
+//using Character
+
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    String s=sc.nextLine();
+	    StringBuilder res=new StringBuilder();
+	    for(char str:s.toCharArray()){
+	        if(Character.isLowerCase(str)){
+	            res.append(Character.toUpperCase(str));
+	        }
+	       else if(Character.isUpperCase(str)){
+	            res.append(Character.toLowerCase(str));
+	        }
+	        else{
+	            res.append(str);
+	        }
+	    }
+	    System.out.println(res.toString());
+	}
+}
+
+//Without using length and character
+
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    String s=sc.nextLine();
+	    StringBuilder res=new StringBuilder();
+	    for(char str:s.toCharArray()){
+	        if(str>= 'A' && str<='Z'){
+	            res.append((char)(str+32));
+	        }
+	       else if(str>='a' && str<='z'){
+	            res.append((char)(str-32));
+	        }
+	        else{
+	            res.append(str);
+	        }
+	    }
+	    System.out.println(res.toString());
+	}
+}
